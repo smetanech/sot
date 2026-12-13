@@ -1,0 +1,13 @@
+{
+  "product": "sot",
+  "version": "1.0.0",
+  "build": "2026.12.13",
+  "released": "2026-12-13",
+  "channel": "stable",
+  "platform": "Windows x64",
+  "base": {
+    "size": 8350296,
+    "words": 65000,
+    "phrases": 84941
+  }
+}

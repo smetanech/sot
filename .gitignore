@@ -1,0 +1,25 @@
+# Служебные файлы Windows
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Временные файлы и логи
+*.log
+*.tmp
+*.temp
+~$*
+*.bak
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Файлы удаления, которые создаёт установщик
+unins*.exe
+unins*.dat
+
+# Локальные тестовые каталоги
+samples/
+testtexts/
+_scratch/
